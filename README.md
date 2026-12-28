@@ -1,28 +1,36 @@
-# Welcome to my GitHub!
+# Digital systems for mines, cities and infrastructure
 
-👋 Hi there, I'm Rishabh Singh, a Geospatial & Data Engineer specializing in geospatial workflows for infrastructure planning. I leverage advanced GIS technologies, machine learning, and data analytics to solve complex urban challenges in mining optimization, transportation planning, environmental analysis, and demographic studies.
+<img src="assets/mine-to-city.jpg" alt="A mine and a city joined by one road" width="340" align="right">
 
-## My Expertise
-🎯 I specialize in **Geospatial web apps**, **ArcGIS Pro/Enterprise**, **Python**, **JS**, **R**, **QGIS**, and **IoT integration** for real-time spatial analysis. My work spans from mining workflow optimization and social and environmental vulnerability assessments to web scraping electric vehicle data and conducting market analysis and also using natural language processing for public engagement insights in government project docs in the US.
+I'm Rishabh Singh, an infrastructure digitalization consultant. I find where operations lose time and money, then design and build the systems that fix it.
 
-## Current Focus Areas
-🌱 I'm currently advancing the application of IOT devices in simple web maps and advanced web mapping applications that use GIS features to understand and display better data and hence create better dashboards too. My projects demonstrate the power of combining geospatial analysis with modern data science to create actionable solutions for industry and government.
+- **Now:** mine digitalization at InstaDigin, India
+- **Before:** regional planning at PlanRVA, sustainability at WSP, environment and safety at Vedanta
+- **Studied:** city and regional planning at Cornell, environmental engineering at IIT (ISM) Dhanbad
 
-## Featured Projects
-🚀 **Mining Optimization with GIS** - Real-time truck telematics and 3D visualization
-📊 **Regional Demographics Analysis** - Income disparity mapping across Richmond, VA
-🧠 **NLP Sentiment Analysis** - Public transportation plan feedback analysis
-⚡ **EV Market Intelligence** - Delhi electric vehicle adoption trends and infrastructure mapping
-🌡️ **Heat Sensitivity Index** - Climate vulnerability assessment for urban populations
+**[See the portfolio](https://planwithdata.github.io)** · [LinkedIn](https://www.linkedin.com/in/rishabhsingh9512/) · [Email](mailto:rishabhsingh.fin@gmail.com)
 
-## Collaboration Opportunities
-💞️ I'm looking to collaborate on projects involving **geospatial data science**, **urban sustainability analytics**, **mining technology optimization**, and **climate adaptation planning**. If you're working on data-driven solutions for infrastructure, environmental planning, or smart city initiatives, let's connect!
+<br clear="right">
 
-## How to Reach Me
-📫 Connect with me on [LinkedIn](www.linkedin.com/in/rishabhsingh9512) or email me at rishabhsingh.fin@gmail.com. I'm always open to discussing innovative applications of GIS and data science in real-world problem solving.
+## Selected work
 
-## About My Work
-⚡ **Fun fact**: My projects have directly supported mining operations efficiency, regional planning decisions, and policy development across multiple states and countries. I believe in making complex spatial data accessible and actionable for decision-makers.
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/DIGIN-Mine-Planning-GIS"><img src="assets/mine-planning.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/DIGIN-Mine-Planning-GIS">A live planning map for limestone mines</a></b><br>Plan, track and check a mine on one map</td>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/3D-Mine-Lab"><img src="assets/3d-mine-lab.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/3D-Mine-Lab">3D Mine Lab</a></b><br>Test a cut before anyone moves a machine</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/CAD-Excel-Converter"><img src="assets/survey-toolkit.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/CAD-Excel-Converter">Survey to office toolkit</a></b><br>No more retyping coordinates</td>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/EV-Sales-India2024"><img src="assets/delhi-ev.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/EV-Sales-India2024">Delhi's electric vehicle shift</a></b><br>Where the next chargers should go</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/Regional-Demographics-Visualizations"><img src="assets/richmond-2050.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/Regional-Demographics-Visualizations">Planning Richmond</a></b><br>Seeing past regional averages</td>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/Sentiment-Analysis_NLP"><img src="assets/public-voice.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/Sentiment-Analysis_NLP">Reading every public comment</a></b><br>763 opinions sorted by AI</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/Heat-Sensitivity-Index-for-Richmond--VA"><img src="assets/heat-index.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/Heat-Sensitivity-Index-for-Richmond--VA">Who is most at risk from heat</a></b><br>23 measures, one score</td>
+    <td width="50%" valign="top"><a href="https://github.com/planwithdata/Scoped"><img src="assets/scoped.jpg" alt=""></a><br><b><a href="https://github.com/planwithdata/Scoped">Scoped</a></b><br>A sustainability score for anywhere</td>
+  </tr>
+</table>
 
-Let's build data-driven solutions that make a real impact! 🌍
-
+Built mostly with Python, JavaScript, PostGIS, QGIS, ArcGIS, Leaflet and Three.js. Pictures are AI-generated illustrations.
